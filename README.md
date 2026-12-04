@@ -1,2 +1,2 @@
 # FloxEmu
-Emulator Nintendo Switch on Android
+Emulator Nintendo Switch on Android Based on suyu
